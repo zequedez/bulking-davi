@@ -3,42 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fitness App</title>
     <link rel="stylesheet" href="styles.css">
+    <title>Bulking Davi Fitness App</title>
 </head>
 <body>
     <header>
-        <h1>Welcome to the Fitness App</h1>
+        <h1>Bulking Davi Fitness App</h1>
     </header>
     <main>
-        <section>
-            <h2>Your Daily Fitness</h2>
-            <p>Track your workouts, meals, and progress here.</p>
-        </section>
-        <section>
-            <h2>Workout Tracker</h2>
+        <section id="workout-tracking">
+            <h2>Workout Tracking</h2>
             <form id="workout-form">
-                <label for="workout-type">Workout Type:</label>
-                <input type="text" id="workout-type" name="workout-type" required>
-                <br>
-                <label for="duration">Duration (minutes):</label>
-                <input type="number" id="duration" name="duration" required>
-                <br>
+                <!-- Form for workout entries -->
+                <label for="exercise">Exercise:</label>
+                <input type="text" id="exercise" name="exercise" required>
+                <label for="sets">Sets:</label>
+                <input type="number" id="sets" name="sets" required>
+                <label for="reps">Reps:</label>
+                <input type="number" id="reps" name="reps" required>
                 <button type="submit">Add Workout</button>
             </form>
+            <div id="workout-log"></div>
         </section>
-        <section>
-            <h2>Nutrition</h2>
-            <p>Log your meals and monitor your diet.</p>
+        <section id="diet-planning">
+            <h2>Diet Planning</h2>
+            <form id="diet-form">
+                <!-- Form for diet entries -->
+                <label for="food">Food:</label>
+                <input type="text" id="food" name="food" required>
+                <label for="calories">Calories:</label>
+                <input type="number" id="calories" name="calories" required>
+                <button type="submit">Add Food</button>
+            </form>
+            <div id="diet-log"></div>
         </section>
-        <section>
-            <h2>Progress</h2>
-            <p>View your progress over time.</p>
+        <section id="weight-monitoring">
+            <h2>Weight Monitoring</h2>
+            <form id="weight-form">
+                <!-- Form for weight entries -->
+                <label for="weight">Weight:</label>
+                <input type="number" id="weight" name="weight" required>
+                <button type="submit">Save Weight</button>
+            </form>
+            <div id="weight-log"></div>
+        </section>
+        <section id="goals">
+            <h2>Goals</h2>
+            <form id="goals-form">
+                <!-- Form for setting goals -->
+                <label for="goal">Set a Goal:</label>
+                <input type="text" id="goal" name="goal" required>
+                <button type="submit">Add Goal</button>
+            </form>
+            <div id="goals-log"></div>
         </section>
     </main>
-    <footer>
-        <p>&copy; 2026 Fitness App Inc.</p>
-    </footer>
     <script src="script.js"></script>
 </body>
 </html>
