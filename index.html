@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Fitness App</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Your Daily Fitness</h2>
+            <p>Track your workouts, meals, and progress here.</p>
+        </section>
+        <section>
+            <h2>Workout Tracker</h2>
+            <form id="workout-form">
+                <label for="workout-type">Workout Type:</label>
+                <input type="text" id="workout-type" name="workout-type" required>
+                <br>
+                <label for="duration">Duration (minutes):</label>
+                <input type="number" id="duration" name="duration" required>
+                <br>
+                <button type="submit">Add Workout</button>
+            </form>
+        </section>
+        <section>
+            <h2>Nutrition</h2>
+            <p>Log your meals and monitor your diet.</p>
+        </section>
+        <section>
+            <h2>Progress</h2>
+            <p>View your progress over time.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Fitness App Inc.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
